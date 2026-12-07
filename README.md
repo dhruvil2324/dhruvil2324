@@ -10,7 +10,7 @@ Final-year B.E. CSE (Cyber Security) student focused on building practical skill
 |---|---|
 | [owasp-top10-practice-lab](https://github.com/dhruvil2324/owasp-top10-practice-lab) | OWASP Top 10 testing on DVWA — SQLi, XSS, CSRF, LFI/RFI using Burp Suite |
 | [exploitation-system-security-lab](https://github.com/dhruvil2324/exploitation-system-security-lab) | Full pentest workflow on Metasploitable2 — recon, exploitation, post-exploitation |
-| [network-recon-lab](https://github.com/dhruvil2324/network-reconn-lab) | Network scanning, packet analysis, vulnerability assessment, and firewall testing |
+| [network-recon-lab](https://github.com/dhruvil2324/network-recon-lab) | Network scanning, packet analysis, vulnerability assessment, and firewall testing |
 | [cyart-soc-team](https://github.com/dhruvil2324/cyart-soc-team) | Wazuh-based SOC lab — detection rules, log analysis, alert investigation |
 
 ---
